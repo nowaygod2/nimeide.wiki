@@ -1,1 +1,1 @@
-[阿斯达多](https://github.com/nowaygod2/nimeide.wiki.git)阿萨斯多
+[阿斯达多](https://github.com/nowaygod2/nimeide/wiki/nothing)阿萨斯多
